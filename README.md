@@ -18,13 +18,17 @@
 
 <a href="https://profile.hackthebox.com/profile/01a166a1-2c68-7107-854b-708c5a07840f"><img width="100%" src="assets/certs.svg" alt="Pro Lab Mythical y Pro Lab Puppet de Hack The Box, verificados, noviembre 2026"></a>
 
-### Proyectos
+### Hawk Toolkit
+
+<p>Suite propia de herramientas de seguridad en Python, sin dependencias pesadas: cubre el ciclo completo desde el reconocimiento hasta la detección. <b>Ofensivas</b> en rojo, <b>defensivas</b> en morado.</p>
 
 <p align="center">
-  <a href="https://github.com/0xKroveth/Soc-Bot-TG"><img width="49%" src="assets/proj-sentinel.svg" alt="SentinelBot"></a>
-  <a href="https://github.com/0xKroveth/Soc-Bot-v2"><img width="49%" src="assets/proj-ciberbot.svg" alt="CiberBot"></a>
-  <a href="https://github.com/0xKroveth/esp32lucesled"><img width="49%" src="assets/proj-esp32.svg" alt="ESP32 RGB Controller"></a>
-  <a href="https://github.com/0xKroveth?tab=repositories"><img width="49%" src="assets/proj-more.svg" alt="Ver todos los repositorios"></a>
+  <a href="https://github.com/0xKroveth/reconhawk"><img width="49%" src="assets/proj-reconhawk.svg" alt="ReconHawk: OSINT y reconocimiento DNS"></a>
+  <a href="https://github.com/0xKroveth/nethawk"><img width="49%" src="assets/proj-nethawk.svg" alt="NetHawk: escáner de red asíncrono"></a>
+  <a href="https://github.com/0xKroveth/fuzzhawk"><img width="49%" src="assets/proj-fuzzhawk.svg" alt="FuzzHawk: fuzzer web recursivo"></a>
+  <a href="https://github.com/0xKroveth/vulnhawk"><img width="49%" src="assets/proj-vulnhawk.svg" alt="VulnHawk: escáner de vulnerabilidades web"></a>
+  <a href="https://github.com/0xKroveth/honeyhawk"><img width="49%" src="assets/proj-honeyhawk.svg" alt="HoneyHawk: honeypot defensivo"></a>
+  <a href="https://github.com/0xKroveth/loghawk"><img width="49%" src="assets/proj-loghawk.svg" alt="LogHawk: analizador de logs / mini-SIEM"></a>
 </p>
 
 ### Habilidades
