@@ -20,7 +20,11 @@
 
 ### Hawk Toolkit
 
-<p>Suite propia de herramientas de seguridad en Python, sin dependencias pesadas: cubre el ciclo completo desde el reconocimiento hasta la detección. <b>Ofensivas</b> en rojo, <b>defensivas</b> en morado.</p>
+<p>Suite propia de herramientas de seguridad, sin dependencias pesadas: cubre el ciclo completo desde el reconocimiento hasta la detección. <b>Ofensivas</b> en rojo, <b>defensivas</b> en morado.</p>
+
+<p align="center">
+  <a href="https://github.com/0xKroveth/keyhawk"><img width="100%" src="assets/proj-keyhawk.svg" alt="KeyHawk: cazador de secretos filtrados en GitHub, en Rust"></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/0xKroveth/reconhawk"><img width="49%" src="assets/proj-reconhawk.svg" alt="ReconHawk: OSINT y reconocimiento DNS"></a>
