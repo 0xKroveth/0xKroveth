@@ -44,6 +44,7 @@
 <p align="center">
   <a href="https://profile.hackthebox.com/profile/01a166a1-2c68-7107-854b-708c5a07840f"><img src="https://img.shields.io/badge/Hack_The_Box-0b0d12?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box"></a>
   <a href="https://github.com/0xKroveth?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-0b0d12?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"></a>
+  <a href="https://0xkroveth.github.io"><img src="https://img.shields.io/badge/Portfolio-0b0d12?style=for-the-badge&logo=gnometerminal&logoColor=ff2e3f" alt="Portfolio de 0xKroveth"></a>
 </p>
 
 <p align="center"><sub>Todo el material publicado tiene fines educativos y de auditoría ética.</sub></p>
